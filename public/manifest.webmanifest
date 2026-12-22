@@ -1,0 +1,22 @@
+{
+  "id": "/",
+  "name": "تاكسي صنعاء - السائق",
+  "short_name": "تاكسي صنعاء",
+  "description": "تطبيق سائق التاكسي في صنعاء لإدارة الرحلات والأرباح والمحفظة بالريال اليمني.",
+  "dir": "rtl",
+  "lang": "ar",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1E293B",
+  "background_color": "#1E293B",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

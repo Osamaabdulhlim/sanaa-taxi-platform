@@ -1,0 +1,6 @@
+{
+  "name": "تاكسي صنعاء - السائق",
+  "description": "تطبيق ويب متجاوب (PWA) لسائقي التاكسي في صنعاء لإدارة الرحلات والأرباح والدعم بالريال اليمني.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
